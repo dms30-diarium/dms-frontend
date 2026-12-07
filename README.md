@@ -1,3 +1,6 @@
+Read this in: [English](README.md) | [Svenska](README_sv_SE.md)
+
+
 # DMS frontend deployment
 
 ## Description
