@@ -89,12 +89,7 @@ Projektets källkod finns på GitHub:
 ## Licens
 
 Projektet är publicerat på GitHub och avsett att kunna användas och vidareutvecklas av andra utvecklare.
-
-> **OBS:** Projektets licens behöver fastställas och dokumenteras.
->
-> Ange vilken licens som gäller och lägg till en `LICENSE`-fil i projektets rotkatalog.
->
-> Att ett projekt är publikt på GitHub innebär inte automatiskt att det är licensierat som open source.
+Licens: [MIT](LICENSE)
 
 ## Bidra till projektet
 
